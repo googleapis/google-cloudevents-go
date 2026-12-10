@@ -1,6 +1,6 @@
 module github.com/googleapis/google-cloudevents-go/examples
 
-go 1.23.0
+go 1.26.0
 
 replace github.com/googleapis/google-cloudevents-go v0.0.0 => ./..
 
