@@ -1,11 +1,3 @@
 {
-  "extends": [
-    "config:recommended"
-  ],
-  "schedule": [
-    "on the first day of the month"
-  ],
-  "constraints": {
-    "go": "1.23"
-  }
+  "enabled": false
 }
