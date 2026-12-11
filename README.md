@@ -20,7 +20,7 @@ To install this package, run:
 go get -u github.com/googleapis/google-cloudevents-go
 ```
 
-This library requires Go 1.17+ and is tested with Go 1.19.
+This library requires Go 1.26+.
 
 ## Usage
 
