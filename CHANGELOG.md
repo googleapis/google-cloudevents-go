@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.11.0](https://github.com/googleapis/google-cloudevents-go/compare/v0.10.0...v0.11.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* Remove BeyondCorp ClientConnectorServices and ClientGateways event types ([#297](https://github.com/googleapis/google-cloudevents-go/issues/297))
+
+### Features
+
+* Add event types for Dataproc, Gemini Cloud Assist, Firebase Auth v2, Firebase Data Connect, and updated Eventarc resources ([#297](https://github.com/googleapis/google-cloudevents-go/issues/297)) ([bb99f1d](https://github.com/googleapis/google-cloudevents-go/commit/bb99f1d8cba9c0a83090d747d6901de19b0584d7))
+* Remove BeyondCorp ClientConnectorServices and ClientGateways event types ([#297](https://github.com/googleapis/google-cloudevents-go/issues/297)) ([bb99f1d](https://github.com/googleapis/google-cloudevents-go/commit/bb99f1d8cba9c0a83090d747d6901de19b0584d7))
+
+
+### Bug Fixes
+
+* **deps:** Update google.golang.org/genproto digest to f173205 ([#298](https://github.com/googleapis/google-cloudevents-go/issues/298)) ([727ebde](https://github.com/googleapis/google-cloudevents-go/commit/727ebde97a3863c735d60b3632f94a428dbb0ea8))
+
 ## [0.10.0](https://github.com/googleapis/google-cloudevents-go/compare/v0.9.0...v0.10.0) (2025-06-27)
 
 
